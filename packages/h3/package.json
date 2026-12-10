@@ -40,7 +40,7 @@
     "vitest": "^4.1.9"
   },
   "peerDependencies": {
-    "h3": "^2.0.0",
+    "h3": ">=2.0.0",
     "vike": ">=0.4.268"
   },
   "sideEffects": false,

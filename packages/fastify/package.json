@@ -41,7 +41,7 @@
     "vitest": "^4.1.9"
   },
   "peerDependencies": {
-    "fastify": "^5.12.5",
+    "fastify": ">=5.12.5",
     "vike": ">=0.4.268"
   },
   "sideEffects": false,
