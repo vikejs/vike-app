@@ -41,12 +41,12 @@
     "express": "^5.2.1",
     "tsdown": "^0.21.10",
     "typescript": "^5.9.3",
-    "vike": "^0.4.268",
+    "vike": "^0.5.0",
     "vitest": "^4.1.9"
   },
   "peerDependencies": {
-    "express": "^4.0.0 || ^5.0.0",
-    "vike": "^0.4.268"
+    "express": ">=4.0.0",
+    "vike": ">=0.4.268"
   },
   "sideEffects": false,
   "keywords": [

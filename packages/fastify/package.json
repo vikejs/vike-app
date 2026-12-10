@@ -37,12 +37,12 @@
     "fastify": "^5.12.5",
     "tsdown": "^0.21.10",
     "typescript": "^5.9.3",
-    "vike": "^0.4.268",
+    "vike": "^0.5.0",
     "vitest": "^4.1.9"
   },
   "peerDependencies": {
-    "fastify": "^5.12.5",
-    "vike": "^0.4.268"
+    "fastify": ">=5.12.5",
+    "vike": ">=0.4.268"
   },
   "sideEffects": false,
   "keywords": [

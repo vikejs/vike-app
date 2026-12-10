@@ -3,6 +3,7 @@ export * from "@universal-middleware/hono";
 
 import { type App, apply, createHandler } from "@universal-middleware/hono";
 import type { MiddlewareHandler } from "hono";
+import { matchedRoutes } from "hono/route";
 import { getMiddlewaresPipe_handlers, getMiddlewaresPipe_nonHandlers } from "vike/__internal";
 
 type EnhancedMiddlewareHono = Parameters<typeof apply>[1][number];
@@ -79,7 +80,7 @@ function guardAppNotFound(app: App) {
       throw new Error(errMsg);
     }
     // app.route() copies the routes but not app.notFound(), so a parent app would answer its own 404 instead of the pages
-    const route = c.req.matchedRoutes.find((route) => route.handler === guard);
+    const route = matchedRoutes(c).find((route) => route.handler === guard);
     if (!route || !app.routes.includes(route)) {
       const errMsg =
         `${errMsgIntro} an app that vike(app) was called on was mounted with app.route(), ${errMsgExplanation}. Call vike(app) on the app that serves the requests, the parent, and not on the mounted app.` as const;
@@ -87,10 +88,15 @@ function guardAppNotFound(app: App) {
     }
     fallThrough.add(c);
     const notFound = c.notFound;
-    c.notFound = () => {
-      fallThrough.delete(c);
-      return notFound();
-    };
+    // Hono 5 defines `c.notFound` as a getter, which an assignment can't override
+    Object.defineProperty(c, "notFound", {
+      value: () => {
+        fallThrough.delete(c);
+        return notFound();
+      },
+      configurable: true,
+      writable: true,
+    });
     await next();
   };
   app.use(guard);
