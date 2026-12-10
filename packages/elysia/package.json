@@ -37,12 +37,12 @@
     "srvx": "^0.11.17",
     "tsdown": "^0.21.10",
     "typescript": "^5.9.3",
-    "vike": "^0.4.268",
+    "vike": "^0.5.0",
     "vitest": "^4.1.9"
   },
   "peerDependencies": {
     "elysia": "^1.4.30",
-    "vike": "^0.4.268"
+    "vike": "^0.4.268 || ^0.5.0"
   },
   "sideEffects": false,
   "keywords": [

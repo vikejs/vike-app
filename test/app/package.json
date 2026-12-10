@@ -4,6 +4,6 @@
   "type": "module",
   "devDependencies": {
     "@universal-middleware/core": "^0.7.1",
-    "vike": "^0.4.268"
+    "vike": "^0.5.0"
   }
 }

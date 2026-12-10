@@ -36,12 +36,12 @@
     "hono": "^4.13.13",
     "tsdown": "^0.21.10",
     "typescript": "^5.9.3",
-    "vike": "^0.4.268",
+    "vike": "^0.5.0",
     "vitest": "^4.1.9"
   },
   "peerDependencies": {
     "hono": "^4.13.13",
-    "vike": "^0.4.268"
+    "vike": "^0.4.268 || ^0.5.0"
   },
   "sideEffects": false,
   "keywords": [
