@@ -40,7 +40,7 @@
     "vitest": "^4.1.9"
   },
   "peerDependencies": {
-    "hono": "^4.13.13 || ^5.0.0",
+    "hono": ">=4.13.13",
     "vike": ">=0.4.268"
   },
   "sideEffects": false,
