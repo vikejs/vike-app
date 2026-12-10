@@ -1,3 +1,12 @@
+## [0.4.2](https://github.com/vikejs/vike-app/compare/@vikejs/elysia@0.4.1...@vikejs/elysia@0.4.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* support Vike 0.5, and Hono 5 ([#25](https://github.com/vikejs/vike-app/issues/25)) ([3f702f0](https://github.com/vikejs/vike-app/commit/3f702f0e54f9d6aba0a33daf339826a482daaccd))
+
+
+
 ## [0.4.1](https://github.com/vikejs/vike-server-adapters/compare/@vikejs/elysia@0.4.0...@vikejs/elysia@0.4.1) (2026-10-15)
 
 
