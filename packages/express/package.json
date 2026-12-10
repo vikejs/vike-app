@@ -46,7 +46,7 @@
   },
   "peerDependencies": {
     "express": "^4.0.0 || ^5.0.0",
-    "vike": "^0.4.268 || ^0.5.0"
+    "vike": ">=0.4.268"
   },
   "sideEffects": false,
   "keywords": [
