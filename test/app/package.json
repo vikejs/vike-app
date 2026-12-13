@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "@universal-middleware/core": "^0.7.1",
+    "@universal-middleware/core": "^0.7.3",
     "vike": "^0.5.0"
   }
 }

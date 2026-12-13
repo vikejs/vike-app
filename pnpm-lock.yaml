@@ -30,15 +30,15 @@ importers:
   packages/elysia:
     dependencies:
       '@universal-middleware/elysia':
-        specifier: ^0.9.0
-        version: 0.9.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
+        specifier: ^0.9.2
+        version: 0.9.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
     devDependencies:
       '@types/node':
         specifier: ^20.19.43
         version: 20.19.43
       '@universal-middleware/core':
-        specifier: ^0.7.1
-        version: 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
+        specifier: ^0.7.3
+        version: 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
       elysia:
         specifier: ^1.4.30
         version: 1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3)
@@ -53,7 +53,7 @@ importers:
         version: 5.9.3
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
+        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
       vitest:
         specifier: ^4.1.9
         version: 4.1.9(@types/node@20.19.43)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
@@ -61,8 +61,8 @@ importers:
   packages/express:
     dependencies:
       '@universal-middleware/express':
-        specifier: ^0.6.0
-        version: 0.6.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
+        specifier: ^0.6.3
+        version: 0.6.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
     devDependencies:
       '@types/connect':
         specifier: ^3.4.38
@@ -77,8 +77,8 @@ importers:
         specifier: ^20.19.43
         version: 20.19.43
       '@universal-middleware/core':
-        specifier: ^0.7.1
-        version: 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
+        specifier: ^0.7.3
+        version: 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
       connect:
         specifier: ^3.7.0
         version: 3.7.0
@@ -96,7 +96,7 @@ importers:
         version: 5.9.3
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
+        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
       vitest:
         specifier: ^4.1.9
         version: 4.1.9(@types/node@20.19.43)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
@@ -104,8 +104,8 @@ importers:
   packages/fastify:
     dependencies:
       '@universal-middleware/fastify':
-        specifier: ^0.7.0
-        version: 0.7.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
+        specifier: ^0.7.2
+        version: 0.7.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
       srvx:
         specifier: ^0.11.17
         version: 0.11.17
@@ -114,8 +114,8 @@ importers:
         specifier: ^20.19.43
         version: 20.19.43
       '@universal-middleware/core':
-        specifier: ^0.7.1
-        version: 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
+        specifier: ^0.7.3
+        version: 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
       fastify:
         specifier: ^5.12.5
         version: 5.12.5
@@ -127,7 +127,7 @@ importers:
         version: 5.9.3
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
+        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
       vitest:
         specifier: ^4.1.9
         version: 4.1.9(@types/node@20.19.43)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
@@ -135,15 +135,15 @@ importers:
   packages/h3:
     dependencies:
       '@universal-middleware/h3':
-        specifier: ^0.7.0
-        version: 0.7.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
+        specifier: ^0.7.3
+        version: 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
     devDependencies:
       '@types/node':
         specifier: ^20.19.43
         version: 20.19.43
       '@universal-middleware/core':
-        specifier: ^0.7.1
-        version: 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
+        specifier: ^0.7.3
+        version: 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
       h3:
         specifier: ^2.0.2
         version: 2.0.2
@@ -155,7 +155,7 @@ importers:
         version: 5.9.3
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
+        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
       vitest:
         specifier: ^4.1.9
         version: 4.1.9(@types/node@20.19.43)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
@@ -163,15 +163,15 @@ importers:
   packages/hono:
     dependencies:
       '@universal-middleware/hono':
-        specifier: ^0.6.0
-        version: 0.6.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
+        specifier: ^0.6.3
+        version: 0.6.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
     devDependencies:
       '@types/node':
         specifier: ^20.19.43
         version: 20.19.43
       '@universal-middleware/core':
-        specifier: ^0.7.1
-        version: 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
+        specifier: ^0.7.3
+        version: 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
       hono:
         specifier: ^5.0.0
         version: 5.0.0
@@ -191,15 +191,15 @@ importers:
   packages/srvx:
     dependencies:
       '@universal-middleware/srvx':
-        specifier: ^0.3.0
-        version: 0.3.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
+        specifier: ^0.3.2
+        version: 0.3.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
     devDependencies:
       '@types/node':
         specifier: ^20.19.43
         version: 20.19.43
       '@universal-middleware/core':
-        specifier: ^0.7.1
-        version: 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
+        specifier: ^0.7.3
+        version: 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
       srvx:
         specifier: ^0.11.17
         version: 0.11.17
@@ -211,16 +211,16 @@ importers:
         version: 5.9.3
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
+        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
 
   test/app:
     devDependencies:
       '@universal-middleware/core':
-        specifier: ^0.7.1
-        version: 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
+        specifier: ^0.7.3
+        version: 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
       vike:
         specifier: ^0.5.0
-        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
+        version: 0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
 
 packages:
 
@@ -933,18 +933,18 @@ packages:
       vite:
         optional: true
 
-  '@universal-middleware/core@0.7.1':
-    resolution: {integrity: sha512-SVxKEjycCfibZnVnr9voo9AMTeAOVBt0V/T2QaiDQVzBVFlgfwMBtz74jrr8CABmc1hVOUCwzTFkpa+OqbC95A==}
+  '@universal-middleware/core@0.7.3':
+    resolution: {integrity: sha512-egAiiEYnCz48Art1LIQQZm8ESrF2XLQAEydRmtEerptAqqaJsM56LOmaqmd2BY7Ax+REQwt0OQ5O3wOIWOAZFw==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@cloudflare/workers-types': ^4 || ^5
-      '@hattip/core': ^0.0.49
-      '@types/express': ^4 || ^5
-      '@webroute/route': ^0.8
-      elysia: ^1
-      fastify: ^5
-      h3: ^1 || ^2
-      hono: ^4
+      '@cloudflare/workers-types': '>=4'
+      '@hattip/core': '>=0.0.49'
+      '@types/express': '>=4'
+      '@webroute/route': '>=0.8'
+      elysia: '>=1'
+      fastify: '>=5'
+      h3: '>=1'
+      hono: '>=4'
       srvx: '>=0.8'
     peerDependenciesMeta:
       '@cloudflare/workers-types':
@@ -966,73 +966,40 @@ packages:
       srvx:
         optional: true
 
-  '@universal-middleware/core@0.7.2':
-    resolution: {integrity: sha512-MFcAC/EzmgzkBZy+CK5I/ViKWHGLC048BHcm9KxTrAUy3czwRY2/oquNZrwvUGBiJLN+PjzoeIMQfYSub+Vefg==}
+  '@universal-middleware/elysia@0.9.2':
+    resolution: {integrity: sha512-YhtdogCcXto6uyqznuDdmbvqnEyT8eyFr2CKvh/e91xlkSUTq6RoCFU3eRvI5ADlsKxI8Jxf+nPH5jhaqO82AQ==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@cloudflare/workers-types': ^4 || ^5
-      '@hattip/core': ^0.0.49
-      '@types/express': ^4 || ^5
-      '@webroute/route': ^0.8
-      elysia: ^1
-      fastify: ^5
-      h3: ^1 || ^2
-      hono: ^4
-      srvx: '>=0.8'
-    peerDependenciesMeta:
-      '@cloudflare/workers-types':
-        optional: true
-      '@hattip/core':
-        optional: true
-      '@types/express':
-        optional: true
-      '@webroute/route':
-        optional: true
-      elysia:
-        optional: true
-      fastify:
-        optional: true
-      h3:
-        optional: true
-      hono:
-        optional: true
-      srvx:
-        optional: true
+      elysia: '>=1.4'
 
-  '@universal-middleware/elysia@0.9.0':
-    resolution: {integrity: sha512-hA2frn+whnLKzTa/k5LDihX6E1ctbxERou8au/8d4KPkJ7AzFbMMaIPMCyooGAmMxwHr2QZqYi381Ey/G464wA==}
+  '@universal-middleware/express@0.6.3':
+    resolution: {integrity: sha512-kstmsf3GJtmgFHzzFR3wZasFPHRlKKn3krB6+vkV1uC/Mh9cQIiJgkufm+1Y7PNyGqN1uP8YHzv3TcEpEHWxMg==}
+    engines: {node: '>=22'}
+
+  '@universal-middleware/fastify@0.7.2':
+    resolution: {integrity: sha512-mLXu1j50vYDKBKr+2xBruG19Kf/7g2p/yRj28Em7+/eWzKd3oKs9pJO4t84+vjFbZ873hs3wVCY6p02xGXnMrA==}
     engines: {node: '>=22'}
     peerDependencies:
-      elysia: ^1.4
+      fastify: '>=5'
 
-  '@universal-middleware/express@0.6.0':
-    resolution: {integrity: sha512-EGdGa1K4kE8v5AmFGrE9+ZB5WA5ZVWk1QCCCWdhMY13ceGIuAQgkGgCyN27pyETwNKmXWyKsPz0Hnztkcmo+pw==}
-    engines: {node: '>=22'}
-
-  '@universal-middleware/fastify@0.7.0':
-    resolution: {integrity: sha512-/urRGNbfR8KwJmUIFJx0UR4OvKtaiOFXSmWuazSPYTqfrP8Hk9xyGYk1aGLj7rL+OBVSUnFC0Jt2DSIJLpP24Q==}
+  '@universal-middleware/h3@0.7.3':
+    resolution: {integrity: sha512-oA/juEMVGOKGpGro9JtgdHzG4oOAGJ7n2dPXGF5bRtNK5xc2hgrpHO/zejfH7GL0sXE32+2+fCm6FbGeLVurTw==}
     engines: {node: '>=22'}
     peerDependencies:
-      fastify: ^5
+      h3: '>=2'
 
-  '@universal-middleware/h3@0.7.0':
-    resolution: {integrity: sha512-79M1KYuytYnVEPnF4bpdEQxcTyRpb2735LdQZ/qfVJB8fAJ9qOWjORBgE5HwxsKEnrea+zU5VqNIV5l4k/L5Dg==}
+  '@universal-middleware/hono@0.6.3':
+    resolution: {integrity: sha512-wWy4mvLzMdNX2KwWktFOftzR+QeM+KTOvIe9gEE7vnFV0I+Q71/bchj/2K/Ep6l6TLIblRpM6PmkkiCbSI3U8A==}
     engines: {node: '>=22'}
     peerDependencies:
-      h3: ^2
-
-  '@universal-middleware/hono@0.6.0':
-    resolution: {integrity: sha512-ZFcpELQdOeRXRWh/3pjBqZ3pHmFwS2c5xeCfX/bd8A2J0YLsuqtNkIey8xwAkliwbGGIkgcGzCRueOtMT4YIuQ==}
-    engines: {node: '>=22'}
-    peerDependencies:
-      hono: ^4
+      hono: '>=4'
 
   '@universal-middleware/node@0.2.9':
     resolution: {integrity: sha512-a1zIvxlYGxCp1jPpkCsytDxGjyFwCevG/xkeGue1kS/NRF3Oxh8iZMQqdq/ojmiNKTVdXyPVJDtZ+8g8tM/FdA==}
     engines: {node: '>=22'}
 
-  '@universal-middleware/srvx@0.3.0':
-    resolution: {integrity: sha512-XoiOfXQHd/itxv7md/GEzs+oXVtXC0R48l24fSGB9THpRXv8NMF76eKpX0Wj1iHqQCp6CwBYjJQWth4ObF1yYg==}
+  '@universal-middleware/srvx@0.3.2':
+    resolution: {integrity: sha512-+8G1/sfM+2oQHe436vQw7tv8MRyxy0TSEGN8ibeyvifhPZuS2E48fCCilR8XLczO6S9e7O3W2kqoDWn6fgd3/g==}
     engines: {node: '>=22'}
     peerDependencies:
       srvx: '>=0.8'
@@ -1488,10 +1455,6 @@ packages:
   hasown@2.0.4:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
-
-  hono@4.13.13:
-    resolution: {integrity: sha512-CQ46U0ZkAGmbT/4UxdzzGJpacP2IeKgY4a5/tOI9AABbpOMfK739wfDXmv1usCk+3RkKj1hQy4/fjhiwa2xlrA==}
-    engines: {node: '>=16.9.0'}
 
   hono@5.0.0:
     resolution: {integrity: sha512-+EP4+PFiq78pifh+iQKBQFkavoP37i+ZAPaV1cVdU+fpBRe25Sp1M2pwZb01Ixt5d3GL5Hndtv9V9pGHgw7hxw==}
@@ -2074,8 +2037,8 @@ packages:
     resolution: {integrity: sha512-sf4i37nQ2LBx4m3wB74y+ubopq6W/dIzXg0FDGjsYnZHVa1Da8FH853wlL2gtUhg+xJXjfk3kUZS3BRoQeoQBQ==}
     engines: {node: '>=6'}
 
-  tough-cookie@6.0.2:
-    resolution: {integrity: sha512-exgYmnmL/sJpR3upZfXG5PoatXQii55xAiXGXzY+sROLZ/Y+SLcp9PgJNI9Vz37HpQ74WvDcLT8eqm+kV3FzrA==}
+  tough-cookie@6.1.1:
+    resolution: {integrity: sha512-rc1lW5ADTz0l5vDXcz/9SU9ud2n5c3eNyDHOaQjf1Qxiu6F4s/DcyCDRsRQ1E2jrgxrS9ig3WhK50nZtuoQ0Dw==}
     engines: {node: '>=16'}
 
   tree-kill@1.2.2:
@@ -2866,33 +2829,12 @@ snapshots:
     optionalDependencies:
       srvx: 1.0.5
 
-  '@universal-deploy/vite@0.2.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))':
+  '@universal-deploy/vite@0.2.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))':
     dependencies:
       '@universal-deploy/netlify': 0.2.5(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
       '@universal-deploy/node': 0.1.15(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
       '@universal-deploy/store': 0.3.0(srvx@0.11.17)
-      '@universal-middleware/express': 0.6.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
-      magic-string: 0.30.21
-      rou3: 1.0.0
-    optionalDependencies:
-      vite: 8.0.16(@types/node@20.19.43)(esbuild@0.28.1)
-    transitivePeerDependencies:
-      - '@cloudflare/workers-types'
-      - '@hattip/core'
-      - '@types/express'
-      - '@webroute/route'
-      - elysia
-      - fastify
-      - h3
-      - hono
-      - srvx
-
-  '@universal-deploy/vite@0.2.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))':
-    dependencies:
-      '@universal-deploy/netlify': 0.2.5(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
-      '@universal-deploy/node': 0.1.15(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
-      '@universal-deploy/store': 0.3.0(srvx@1.0.5)
-      '@universal-middleware/express': 0.6.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
+      '@universal-middleware/express': 0.6.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
       magic-string: 0.30.21
       rou3: 1.0.0
     optionalDependencies:
@@ -2913,7 +2855,7 @@ snapshots:
       '@universal-deploy/netlify': 0.2.5(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
       '@universal-deploy/node': 0.1.15(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
       '@universal-deploy/store': 0.3.0(srvx@1.0.5)
-      '@universal-middleware/express': 0.6.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
+      '@universal-middleware/express': 0.6.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
       magic-string: 0.30.21
       rou3: 1.0.0
     optionalDependencies:
@@ -2929,34 +2871,22 @@ snapshots:
       - hono
       - srvx
 
-  '@universal-middleware/core@0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)':
+  '@universal-middleware/core@0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)':
     dependencies:
       regexparam: 3.0.0
-      tough-cookie: 6.0.2
+      tough-cookie: 6.1.1
     optionalDependencies:
       '@types/express': 5.0.6
       elysia: 1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3)
       fastify: 5.12.5
       h3: 2.0.2
-      hono: 4.13.13
+      hono: 5.0.0
       srvx: 0.11.17
 
-  '@universal-middleware/core@0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)':
+  '@universal-middleware/core@0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)':
     dependencies:
       regexparam: 3.0.0
-      tough-cookie: 6.0.2
-    optionalDependencies:
-      '@types/express': 5.0.6
-      elysia: 1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3)
-      fastify: 5.12.5
-      h3: 2.0.2
-      hono: 4.13.13
-      srvx: 1.0.5
-
-  '@universal-middleware/core@0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)':
-    dependencies:
-      regexparam: 3.0.0
-      tough-cookie: 6.0.2
+      tough-cookie: 6.1.1
     optionalDependencies:
       '@types/express': 5.0.6
       elysia: 1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3)
@@ -2965,45 +2895,9 @@ snapshots:
       hono: 5.0.0
       srvx: 1.0.5
 
-  '@universal-middleware/core@0.7.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)':
+  '@universal-middleware/elysia@0.9.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)':
     dependencies:
-      regexparam: 3.0.0
-      tough-cookie: 6.0.2
-    optionalDependencies:
-      '@types/express': 5.0.6
-      elysia: 1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3)
-      fastify: 5.12.5
-      h3: 2.0.2
-      hono: 4.13.13
-      srvx: 0.11.17
-
-  '@universal-middleware/core@0.7.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)':
-    dependencies:
-      regexparam: 3.0.0
-      tough-cookie: 6.0.2
-    optionalDependencies:
-      '@types/express': 5.0.6
-      elysia: 1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3)
-      fastify: 5.12.5
-      h3: 2.0.2
-      hono: 4.13.13
-      srvx: 1.0.5
-
-  '@universal-middleware/core@0.7.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)':
-    dependencies:
-      regexparam: 3.0.0
-      tough-cookie: 6.0.2
-    optionalDependencies:
-      '@types/express': 5.0.6
-      elysia: 1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3)
-      fastify: 5.12.5
-      h3: 2.0.2
-      hono: 5.0.0
-      srvx: 1.0.5
-
-  '@universal-middleware/elysia@0.9.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)':
-    dependencies:
-      '@universal-middleware/core': 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
+      '@universal-middleware/core': 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
       elysia: 1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
@@ -3015,10 +2909,10 @@ snapshots:
       - hono
       - srvx
 
-  '@universal-middleware/express@0.6.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)':
+  '@universal-middleware/express@0.6.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)':
     dependencies:
-      '@universal-middleware/core': 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
-      '@universal-middleware/node': 0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
+      '@universal-middleware/core': 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
+      '@universal-middleware/node': 0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -3030,24 +2924,9 @@ snapshots:
       - hono
       - srvx
 
-  '@universal-middleware/express@0.6.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)':
+  '@universal-middleware/express@0.6.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)':
     dependencies:
-      '@universal-middleware/core': 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
-      '@universal-middleware/node': 0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
-    transitivePeerDependencies:
-      - '@cloudflare/workers-types'
-      - '@hattip/core'
-      - '@types/express'
-      - '@webroute/route'
-      - elysia
-      - fastify
-      - h3
-      - hono
-      - srvx
-
-  '@universal-middleware/express@0.6.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)':
-    dependencies:
-      '@universal-middleware/core': 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
+      '@universal-middleware/core': 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
       '@universal-middleware/node': 0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
@@ -3060,10 +2939,10 @@ snapshots:
       - hono
       - srvx
 
-  '@universal-middleware/fastify@0.7.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)':
+  '@universal-middleware/fastify@0.7.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)':
     dependencies:
-      '@universal-middleware/core': 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
-      '@universal-middleware/node': 0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
+      '@universal-middleware/core': 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
+      '@universal-middleware/node': 0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
       fastify: 5.12.5
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
@@ -3075,9 +2954,9 @@ snapshots:
       - hono
       - srvx
 
-  '@universal-middleware/h3@0.7.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)':
+  '@universal-middleware/h3@0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)':
     dependencies:
-      '@universal-middleware/core': 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
+      '@universal-middleware/core': 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
       h3: 2.0.2
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
@@ -3089,9 +2968,9 @@ snapshots:
       - hono
       - srvx
 
-  '@universal-middleware/hono@0.6.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)':
+  '@universal-middleware/hono@0.6.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)':
     dependencies:
-      '@universal-middleware/core': 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
+      '@universal-middleware/core': 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
       hono: 5.0.0
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
@@ -3103,23 +2982,9 @@ snapshots:
       - h3
       - srvx
 
-  '@universal-middleware/node@0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)':
+  '@universal-middleware/node@0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)':
     dependencies:
-      '@universal-middleware/core': 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
-    transitivePeerDependencies:
-      - '@cloudflare/workers-types'
-      - '@hattip/core'
-      - '@types/express'
-      - '@webroute/route'
-      - elysia
-      - fastify
-      - h3
-      - hono
-      - srvx
-
-  '@universal-middleware/node@0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)':
-    dependencies:
-      '@universal-middleware/core': 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
+      '@universal-middleware/core': 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -3133,7 +2998,7 @@ snapshots:
 
   '@universal-middleware/node@0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)':
     dependencies:
-      '@universal-middleware/core': 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
+      '@universal-middleware/core': 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -3145,9 +3010,9 @@ snapshots:
       - hono
       - srvx
 
-  '@universal-middleware/srvx@0.3.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)':
+  '@universal-middleware/srvx@0.3.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)':
     dependencies:
-      '@universal-middleware/core': 0.7.1(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
+      '@universal-middleware/core': 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
       srvx: 0.11.17
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
@@ -3668,9 +3533,6 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.13.13:
-    optional: true
-
   hono@5.0.0: {}
 
   hookable@6.1.1: {}
@@ -4187,7 +4049,7 @@ snapshots:
 
   totalist@3.0.1: {}
 
-  tough-cookie@6.0.2:
+  tough-cookie@6.1.1:
     dependencies:
       tldts: 7.4.3
 
@@ -4264,7 +4126,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vike@0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1)):
+  vike@0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1)):
     dependencies:
       '@babel/core': 7.29.7
       '@babel/types': 7.29.7
@@ -4273,47 +4135,9 @@ snapshots:
       '@brillout/picocolors': 1.0.31
       '@brillout/vite-plugin-server-entry': 0.7.24
       '@universal-deploy/store': 0.3.0(srvx@0.11.17)
-      '@universal-deploy/vite': 0.2.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
-      '@universal-middleware/core': 0.7.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
-      '@universal-middleware/node': 0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@0.11.17)
-      cac: 6.7.14
-      convert-route: 2.0.0
-      es-module-lexer: 1.7.0
-      json5: 2.2.3
-      magic-string: 1.4.5
-      picomatch: 4.0.7
-      rolldown: 1.0.3
-      semver: 7.8.6
-      sirv: 3.0.2
-      source-map-support: 0.5.21
-      tinyglobby: 0.2.17
-      vite-plugin-wrapper: 0.1.1(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
-    optionalDependencies:
-      vite: 8.0.16(@types/node@20.19.43)(esbuild@0.28.1)
-    transitivePeerDependencies:
-      - '@cloudflare/workers-types'
-      - '@hattip/core'
-      - '@types/express'
-      - '@webroute/route'
-      - elysia
-      - fastify
-      - h3
-      - hono
-      - srvx
-      - supports-color
-
-  vike@0.5.0(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1)):
-    dependencies:
-      '@babel/core': 7.29.7
-      '@babel/types': 7.29.7
-      '@brillout/import': 0.2.6
-      '@brillout/json-serializer': 0.5.27
-      '@brillout/picocolors': 1.0.31
-      '@brillout/vite-plugin-server-entry': 0.7.24
-      '@universal-deploy/store': 0.3.0(srvx@1.0.5)
-      '@universal-deploy/vite': 0.2.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
-      '@universal-middleware/core': 0.7.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
-      '@universal-middleware/node': 0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@4.13.13)(srvx@1.0.5)
+      '@universal-deploy/vite': 0.2.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
+      '@universal-middleware/core': 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
+      '@universal-middleware/node': 0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@0.11.17)
       cac: 6.7.14
       convert-route: 2.0.0
       es-module-lexer: 1.7.0
@@ -4350,7 +4174,7 @@ snapshots:
       '@brillout/vite-plugin-server-entry': 0.7.24
       '@universal-deploy/store': 0.3.0(srvx@1.0.5)
       '@universal-deploy/vite': 0.2.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)(vite@8.0.16(@types/node@20.19.43)(esbuild@0.28.1))
-      '@universal-middleware/core': 0.7.2(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
+      '@universal-middleware/core': 0.7.3(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
       '@universal-middleware/node': 0.2.9(@types/express@5.0.6)(elysia@1.4.30(@sinclair/typebox@0.34.49)(exact-mirror@1.2.2)(file-type@22.0.1)(openapi-types@12.1.3)(typescript@5.9.3))(fastify@5.12.5)(h3@2.0.2)(hono@5.0.0)(srvx@1.0.5)
       cac: 6.7.14
       convert-route: 2.0.0
