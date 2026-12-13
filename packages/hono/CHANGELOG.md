@@ -1,3 +1,12 @@
+## [0.4.3](https://github.com/vikejs/vike-app/compare/@vikejs/hono@0.4.2...@vikejs/hono@0.4.3) (2026-12-13)
+
+
+### Bug Fixes
+
+* don't fail every request when the server build bundles hono but not @vikejs/hono ([#29](https://github.com/vikejs/vike-app/issues/29)) ([f3e867e](https://github.com/vikejs/vike-app/commit/f3e867e9f31c8b841a1db94b772273a191ad5424))
+
+
+
 ## [0.4.2](https://github.com/vikejs/vike-app/compare/@vikejs/hono@0.4.1...@vikejs/hono@0.4.2) (2026-12-10)
 
 
