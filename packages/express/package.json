@@ -28,14 +28,14 @@
     "release:commit": "release-me commit"
   },
   "dependencies": {
-    "@universal-middleware/express": "^0.6.0"
+    "@universal-middleware/express": "^0.6.3"
   },
   "devDependencies": {
     "@types/connect": "^3.4.38",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^20.19.43",
-    "@universal-middleware/core": "^0.7.1",
+    "@universal-middleware/core": "^0.7.3",
     "connect": "^3.7.0",
     "cors": "^2.8.6",
     "express": "^5.2.1",

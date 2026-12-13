@@ -28,11 +28,11 @@
     "release:commit": "release-me commit"
   },
   "dependencies": {
-    "@universal-middleware/h3": "^0.7.0"
+    "@universal-middleware/h3": "^0.7.3"
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
-    "@universal-middleware/core": "^0.7.1",
+    "@universal-middleware/core": "^0.7.3",
     "h3": "^2.0.2",
     "tsdown": "^0.21.10",
     "typescript": "^5.9.3",
