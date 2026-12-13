@@ -2,8 +2,8 @@ export default vike;
 export * from "@universal-middleware/hono";
 
 import { type App, apply, createHandler } from "@universal-middleware/hono";
-import type { MiddlewareHandler } from "hono";
-import { matchedRoutes } from "hono/route";
+import type { Context, MiddlewareHandler } from "hono";
+import type { RouterRoute } from "hono/types";
 import { getMiddlewaresPipe_handlers, getMiddlewaresPipe_nonHandlers } from "vike/__internal";
 
 type EnhancedMiddlewareHono = Parameters<typeof apply>[1][number];
@@ -80,8 +80,9 @@ function guardAppNotFound(app: App) {
       throw new Error(errMsg);
     }
     // app.route() copies the routes but not app.notFound(), so a parent app would answer its own 404 instead of the pages
-    const route = matchedRoutes(c).find((route) => route.handler === guard);
-    if (!route || !app.routes.includes(route)) {
+    const routes = getMatchedRoutes(c);
+    const route = routes?.find((route) => route.handler === guard);
+    if (routes && (!route || !app.routes.includes(route))) {
       const errMsg =
         `${errMsgIntro} an app that vike(app) was called on was mounted with app.route(), ${errMsgExplanation}. Call vike(app) on the app that serves the requests, the parent, and not on the mounted app.` as const;
       throw new Error(errMsg);
@@ -100,4 +101,19 @@ function guardAppNotFound(app: App) {
     await next();
   };
   app.use(guard);
+}
+
+// The routes Hono matched for the request, as matchedRoutes() of hono/route returns them. That helper reads them through
+// a Symbol local to its own copy of Hono, so it throws for a request of another copy, such as the app's when the server
+// build bundles hono but not @vikejs/hono: read them through the Symbol of the request's class instead.
+function getMatchedRoutes(c: Context): RouterRoute[] | undefined {
+  const req = c.req as unknown as Record<symbol, unknown>;
+  for (const key of Object.getOwnPropertySymbols(Object.getPrototypeOf(req))) {
+    const matchResult = req[key];
+    if (Array.isArray(matchResult) && Array.isArray(matchResult[0])) {
+      return (matchResult[0] as [[unknown, RouterRoute], unknown][]).map(([[, route]]) => route);
+    }
+  }
+  // A Hono version that keeps them elsewhere: skip the check rather than fail every request
+  return undefined;
 }

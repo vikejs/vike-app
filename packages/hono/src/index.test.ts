@@ -2,7 +2,7 @@ import { enhance } from "@universal-middleware/core";
 import { type Handler, Hono } from "hono";
 import { cors } from "hono/cors";
 import { logger } from "hono/logger";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import vike, { apply, getContext } from "./index.js";
 import "../../../test/app/start.js";
 
@@ -254,6 +254,32 @@ describe("@vikejs/hono", () => {
       const app = new Hono();
       register(app);
       expect(() => vike(app)).not.toThrow();
+    });
+  });
+
+  // As when the server build bundles hono but not @vikejs/hono, e.g. with Sentry's Vite plugin
+  describe("an app of another copy of Hono than @vikejs/hono's", () => {
+    async function importOtherHono() {
+      vi.resetModules();
+      const { Hono: OtherHono } = await import("hono");
+      expect(OtherHono).not.toBe(Hono);
+      return OtherHono;
+    }
+
+    it("renders a page", async () => {
+      const app = new (await importOtherHono())();
+      vike(app);
+      expect(await (await app.request("/about")).text()).toContain("page /about");
+    });
+
+    it("throws at the first request when the app is mounted with app.route()", async () => {
+      const OtherHono = await importOtherHono();
+      const child = new OtherHono();
+      vike(child);
+      const parent = new OtherHono().route("/", child);
+      parent.onError((error, c) => c.text(error.message, 500));
+
+      expect(await (await parent.request("/about")).text()).toMatch(/mounted with app\.route\(\)/);
     });
   });
 
