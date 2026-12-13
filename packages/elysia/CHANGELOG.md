@@ -1,3 +1,12 @@
+## [0.4.3](https://github.com/vikejs/vike-app/compare/@vikejs/elysia@0.4.2...@vikejs/elysia@0.4.3) (2026-12-13)
+
+
+### Bug Fixes
+
+* update `@universal-middleware/*` ([#30](https://github.com/vikejs/vike-app/issues/30)) ([9030366](https://github.com/vikejs/vike-app/commit/903036649ba5d6c7dea0cb483cdbc77bc80c2cb1))
+
+
+
 ## [0.4.2](https://github.com/vikejs/vike-app/compare/@vikejs/elysia@0.4.1...@vikejs/elysia@0.4.2) (2026-12-10)
 
 
